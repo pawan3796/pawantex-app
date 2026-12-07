@@ -1,0 +1,12 @@
+{
+  "appId": "com.pawantex.app",
+  "appName": "Pawan Tex",
+  "webDir": "www",
+  "server": {
+    "url": "https://pawantex-order.pages.dev/#stock",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
